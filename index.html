@@ -4,316 +4,256 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dharshini | Professional Portfolio</title>
+<title>Dharshini | Data Analyst Portfolio</title>
 
 <style>
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: #f5f7fb;
-  color: #263449;
-  line-height: 1.7;
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+    color: #172b4d;
+    line-height: 1.6;
 }
 
-nav {
-  background: #101f36;
-  padding: 18px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
+header {
+    background: #172b4d;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
 }
 
-nav h2 { color: white; }
+header h2 {
+    color: #58c4a7;
+}
 
 nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 16px;
-  font-size: 14px;
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
 }
 
-nav a:hover { color: #65c9e8; }
-
 .hero {
-  background: linear-gradient(120deg, #101f36, #244b72);
-  color: white;
-  text-align: center;
-  padding: 90px 20px;
+    padding: 100px 8%;
+    background: #e9f1fa;
 }
 
 .hero h1 {
-  font-size: 44px;
-  margin-bottom: 12px;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero span {
+    color: #168c77;
 }
 
 .hero p {
-  font-size: 18px;
-  color: #dce9f5;
-}
-
-.hero .subtitle {
-  margin: 15px 0 25px;
+    max-width: 600px;
+    margin-bottom: 25px;
 }
 
 .btn {
-  display: inline-block;
-  padding: 11px 23px;
-  background: #55c3df;
-  color: #10243b;
-  text-decoration: none;
-  border-radius: 6px;
-  font-weight: bold;
+    display: inline-block;
+    padding: 12px 22px;
+    background: #168c77;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
 }
 
-.container {
-  max-width: 1050px;
-  margin: auto;
-  padding: 35px 22px;
+section {
+    padding: 65px 8%;
 }
 
-section { margin-bottom: 28px; }
-
-.section-title {
-  font-size: 27px;
-  color: #173c62;
-  margin-bottom: 18px;
-}
-
-.card {
-  background: white;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 4px 18px rgba(20,40,70,.06);
-  margin-bottom: 18px;
+h2 {
+    margin-bottom: 25px;
+    color: #172b4d;
 }
 
 .skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
 .skills span {
-  background: #e5eff9;
-  color: #17446e;
-  padding: 9px 17px;
-  border-radius: 6px;
-  font-weight: 600;
-  font-size: 14px;
+    background: #dceeea;
+    padding: 10px 18px;
+    border-radius: 6px;
 }
 
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 18px;
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
 }
 
-.project {
-  background: white;
-  padding: 24px;
-  border-radius: 12px;
-  border-top: 4px solid #3289b7;
-  box-shadow: 0 4px 18px rgba(20,40,70,.06);
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #00000010;
 }
 
-.project h3 {
-  color: #173c62;
-  margin-bottom: 10px;
+.card h3 {
+    margin-bottom: 12px;
 }
 
-.project a, .links a {
-  color: #176ca5;
-  font-weight: bold;
-  text-decoration: none;
+.card p {
+    margin-bottom: 15px;
 }
 
-.project a:hover, .links a:hover {
-  text-decoration: underline;
+.card a {
+    color: #168c77;
+    text-decoration: none;
+    font-weight: bold;
 }
 
-ul {
-  padding-left: 22px;
+.experience {
+    background: #e9f1fa;
+    padding: 25px;
+    border-radius: 10px;
 }
 
 footer {
-  background: #101f36;
-  color: white;
-  text-align: center;
-  padding: 25px;
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 25px;
 }
 
 @media(max-width:600px) {
-  nav { justify-content: center; }
-  nav div { text-align: center; }
-  nav a { margin: 5px; display: inline-block; }
-  .hero h1 { font-size: 34px; }
-  .hero { padding: 65px 18px; }
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        margin-top: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<nav>
-  <h2>Dharshini.</h2>
-  <div>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
-
-<header class="hero">
-  <h1>Hi, I'm Dharshini</h1>
-  <p>Aspiring Data Analyst & Software Developer</p>
-  <p class="subtitle">
-    BCA Student | Python | SQL | Excel | Power BI
-  </p>
-  <a class="btn" href="#projects">Explore My Projects</a>
+<header>
+    <h2>DHARSHINI</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<main class="container">
+<div class="hero">
+    <h1>Hello, I'm <span>Dharshini</span></h1>
+    <h2>Aspiring Data Analyst</h2>
+    <p>
+        BCA student passionate about transforming raw data
+        into meaningful insights using Python, SQL, Excel
+        and data visualization.
+    </p>
+    <a href="#projects" class="btn">Explore My Projects</a>
+</div>
 
 <section id="about">
-  <h2 class="section-title">About Me</h2>
-  <div class="card">
+    <h2>About Me</h2>
     <p>
-      I am a final-year Bachelor of Computer Applications (BCA)
-      student at SDNB Vaishnav College for Women, affiliated with
-      the University of Madras.
+        I am a BCA student interested in Data Analytics.
+        I enjoy working with data, identifying patterns,
+        analyzing business problems and presenting
+        meaningful insights through visualizations.
+        I am continuously improving my analytical and
+        technical skills through projects and internships.
     </p>
-    <p>
-      I am interested in Data Analytics and Software Development.
-      I have knowledge of Python, SQL, Microsoft Excel and data
-      analysis. I enjoy solving problems, analysing information
-      and continuously learning new technologies.
-    </p>
-  </div>
 </section>
 
 <section id="skills">
-  <h2 class="section-title">Technical Skills</h2>
-  <div class="card">
-    <h3>Programming</h3>
+    <h2>Technical Skills</h2>
     <div class="skills">
-      <span>Python</span>
-      <span>SQL</span>
+        <span>Python</span>
+        <span>SQL</span>
+        <span>Microsoft Excel</span>
+        <span>Power BI</span>
+        <span>Pandas</span>
+        <span>NumPy</span>
+        <span>Matplotlib</span>
+        <span>Seaborn</span>
+        <span>Data Cleaning</span>
+        <span>Data Visualization</span>
     </div>
-    <br>
-    <h3>Data Analytics</h3>
-    <div class="skills">
-      <span>Microsoft Excel</span>
-      <span>Power BI</span>
-      <span>Pandas</span>
-      <span>NumPy</span>
-      <span>Matplotlib</span>
-      <span>Data Analysis</span>
-    </div>
-    <br>
-    <h3>Tools</h3>
-    <div class="skills">
-      <span>GitHub</span>
-      <span>Google Colab</span>
-      <span>Jupyter Notebook</span>
-    </div>
-  </div>
 </section>
 
 <section id="projects">
-  <h2 class="section-title">My Projects</h2>
+    <h2>My Projects</h2>
+    <div class="projects">
 
-  <div class="project-grid">
+        <div class="card">
+            <h3>HR Analytics</h3>
+            <p>
+                Analyzed HR data using Python to identify
+                employee trends and generate useful insights
+                through data visualization.
+            </p>
+            <p><b>Tools:</b> Python, Pandas, NumPy,
+            Matplotlib, Seaborn</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
 
-    <div class="project">
-      <h3>HR Analytics Using Python</h3>
-      <p>
-        Analysed employee data using Python libraries such as
-        Pandas, NumPy and data visualisation tools to explore
-        workforce trends.
-      </p>
-      <p><strong>Tools:</strong> Python, Pandas, NumPy, Matplotlib</p>
+        <div class="card">
+            <h3>AI Customer Support Intelligence System</h3>
+            <p>
+                Analyzing customer support tickets to understand
+                resolution time, response performance,
+                ticket trends and customer satisfaction.
+            </p>
+            <p><b>Tools:</b> Python, Pandas, Data Analysis</p>
+            <a href="#" target="_blank">View Project</a>
+            <p><b>Status:</b> In Progress</p>
+        </div>
+
     </div>
-
-    <div class="project">
-      <h3>AI Customer Support Intelligence System</h3>
-      <p>
-        Analysed customer support ticket data to understand
-        resolution time, queue performance, unresolved tickets
-        and customer satisfaction.
-      </p>
-      <p><strong>Tools:</strong> Python, Pandas, Data Analysis</p>
-      <p><em>Portfolio project in progress.</em></p>
-    </div>
-
-    <div class="project">
-      <h3>Sales Prediction</h3>
-      <p>
-        Explore my existing sales prediction project repository
-        and its implementation.
-      </p>
-      <p>
-        <a href="https://github.com/Dharshini-bca/sales-prediction"
-           target="_blank">View GitHub Repository →</a>
-      </p>
-    </div>
-
-  </div>
 </section>
 
 <section id="experience">
-  <h2 class="section-title">Internship Experience</h2>
-  <div class="card">
-    <h3>Data Analyst Intern – JeeviSoft</h3>
-    <p>
-      Gained practical experience in Google Ads search term
-      analysis, keyword filtering, negative keyword suggestions
-      and dashboard-related activities.
-    </p>
-  </div>
-</section>
-
-<section id="certifications">
-  <h2 class="section-title">Certifications</h2>
-  <div class="card">
-    <ul>
-      <li>NPTEL – Relational Database Management Systems</li>
-      <li>Data Science – College Skill Development Course</li>
-      <li>SQL with AI Assistant Querying – FacePrep</li>
-      <li>Data Analyst Internship – JeeviSoft</li>
-    </ul>
-  </div>
+    <h2>Internship Experience</h2>
+    <div class="experience">
+        <h3>Data Analyst Intern – JeeviSoft</h3>
+        <p>Worked on Google Ads data analysis and dashboard
+        related tasks.</p>
+        <ul>
+            <li>Analyzed Google Ads search terms.</li>
+            <li>Worked on positive and negative keyword filtering.</li>
+            <li>Compared seed database and suggested keywords.</li>
+            <li>Reviewed keyword suggestions and cost-waste insights.</li>
+        </ul>
+    </div>
 </section>
 
 <section id="contact">
-  <h2 class="section-title">Contact Me</h2>
-  <div class="card links">
-    <p>GitHub:
-      <a href="https://github.com/Dharshini-bca" target="_blank">
-        View My GitHub
-      </a>
-    </p>
-    <p>LinkedIn: Add your LinkedIn profile link here.</p>
-    <p>Email: Add your professional email address here.</p>
-  </div>
+    <h2>Contact Me</h2>
+    <p>Email: YOUR_EMAIL@gmail.com</p>
+    <p>LinkedIn: YOUR_LINKEDIN_URL</p>
+    <p>GitHub: YOUR_GITHUB_URL</p>
 </section>
 
-</main>
-
 <footer>
-  <p>© 2026 Dharshini | Personal Portfolio</p>
-  <p>Thank you for visiting my portfolio.</p>
+    <p>© 2026 Dharshini | Data Analyst Portfolio</p>
 </footer>
 
 </body>
 </html>
-
