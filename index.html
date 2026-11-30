@@ -2,493 +2,568 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dharshini | Data Analyst</title>
-<meta name="description" content="Dharshini's Data Analyst Portfolio">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dharshini T - BCA student and aspiring Data Analyst. Explore my skills, projects and internship experience.">
+  <title>Dharshini T | Data Analyst Portfolio</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f7f9fc;
-    color: #34445a;
-    line-height: 1.7;
-}
-
-.container {
-    width: 88%;
-    max-width: 1100px;
-    margin: auto;
-}
-
-header {
-    background: white;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    box-shadow: 0 2px 10px #0000000d;
-}
-
-nav {
-    min-height: 70px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.logo {
-    font-size: 23px;
-    font-weight: bold;
-    color: #14243d;
-}
-
-.logo span {
-    color: #168b78;
-}
-
-nav a {
-    text-decoration: none;
-    color: #14243d;
-    margin-left: 15px;
-    font-size: 14px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #168b78;
-}
-
-.hero {
-    background: #eaf1f8;
-    padding: 100px 0;
-}
-
-.hero h3 {
-    color: #168b78;
-    margin-bottom: 12px;
-}
-
-.hero h1 {
-    font-size: clamp(38px, 6vw, 58px);
-    line-height: 1.2;
-    color: #14243d;
-    margin-bottom: 20px;
-}
-
-.hero h1 span {
-    color: #168b78;
-}
-
-.hero p {
-    max-width: 680px;
-    margin-bottom: 25px;
-}
-
-.btn {
-    display: inline-block;
-    background: #168b78;
-    color: white;
-    padding: 11px 22px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 5px;
-}
-
-.btn-outline {
-    background: transparent;
-    border: 1px solid #14243d;
-    color: #14243d;
-}
-
-section {
-    padding: 65px 0;
-}
-
-.section-title {
-    color: #14243d;
-    font-size: 29px;
-    margin-bottom: 12px;
-}
-
-.section-desc {
-    color: #718096;
-    margin-bottom: 25px;
-}
-
-.skills-grid,
-.projects-grid,
-.certificate-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 18px;
-}
-
-.card {
-    background: white;
-    padding: 23px;
-    border: 1px solid #e5eaf1;
-    border-radius: 8px;
-}
-
-.card h3 {
-    color: #14243d;
-    margin-bottom: 8px;
-}
-
-.card p {
-    font-size: 14px;
-}
-
-.tag {
-    display: inline-block;
-    background: #e3f2ee;
-    color: #147663;
-    padding: 4px 10px;
-    margin: 3px;
-    border-radius: 4px;
-    font-size: 12px;
-}
-
-.project ul,
-.experience ul {
-    padding-left: 20px;
-    margin: 12px 0;
-}
-
-.project a {
-    color: #168b78;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-.experience,
-.education {
-    background: white;
-    border-left: 4px solid #168b78;
-    padding: 22px;
-    margin-bottom: 18px;
-    border-radius: 6px;
-}
-
-.meta {
-    color: #718096;
-    font-size: 14px;
-}
-
-.soft-skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.soft-skills span {
-    background: white;
-    padding: 10px 17px;
-    border: 1px solid #e5eaf1;
-    border-radius: 5px;
-}
-
-#contact {
-    background: #eaf1f8;
-}
-
-.contact-links a {
-    color: #168b78;
-    text-decoration: none;
-    font-weight: bold;
-    margin-right: 20px;
-}
-
-footer {
-    background: #14243d;
-    color: white;
-    text-align: center;
-    padding: 22px;
-}
-
-@media(max-width: 700px) {
-    nav {
-        padding: 15px 0;
+  <style>
+    :root {
+      --navy: #14243a;
+      --blue: #2563eb;
+      --light: #f5f8fc;
+      --text: #344256;
+      --muted: #68778b;
+      --border: #e3e9f1;
+      --white: #ffffff;
     }
 
-    nav a {
-        margin: 4px;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: rgba(255,255,255,.96);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      min-height: 70px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
     }
 
     .hero {
-        padding: 65px 0;
+      padding: 105px 0 90px;
+      background: var(--white);
+    }
+
+    .hero-content {
+      max-width: 760px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #eaf1ff;
+      color: var(--blue);
+      padding: 7px 14px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 62px);
+      color: var(--navy);
+      line-height: 1.15;
+      margin-bottom: 15px;
+    }
+
+    .hero h2 {
+      font-size: clamp(20px, 3vw, 27px);
+      color: var(--blue);
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      max-width: 670px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 13px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 21px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .primary {
+      background: var(--blue);
+      color: white;
+    }
+
+    .primary:hover {
+      background: #1d4ed8;
+    }
+
+    .secondary {
+      border: 1px solid var(--border);
+      background: white;
+      color: var(--navy);
+    }
+
+    .secondary:hover {
+      border-color: var(--blue);
+      color: var(--blue);
     }
 
     section {
-        padding: 48px 0;
+      padding: 76px 0;
+      scroll-margin-top: 70px;
     }
-}
-</style>
+
+    .section-title {
+      font-size: 29px;
+      color: var(--navy);
+      margin-bottom: 9px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 25px;
+      height: 100%;
+    }
+
+    .about-text {
+      max-width: 850px;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .card h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 14px;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .skill {
+      background: #f0f4fa;
+      color: #334b69;
+      border-radius: 5px;
+      padding: 7px 11px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .project-card {
+      max-width: 850px;
+    }
+
+    .project-card h3 {
+      font-size: 21px;
+    }
+
+    .project-stack {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      margin: 8px 0 16px;
+    }
+
+    .project-card ul,
+    .experience ul {
+      padding-left: 20px;
+      margin: 14px 0;
+    }
+
+    .project-card li,
+    .experience li {
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .experience {
+      max-width: 850px;
+      margin-bottom: 18px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 5px 0 13px;
+    }
+
+    .education-item,
+    .cert-item {
+      padding: 17px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .education-item:last-child,
+    .cert-item:last-child {
+      border-bottom: none;
+    }
+
+    .education-item h3,
+    .cert-item h3 {
+      margin-bottom: 3px;
+    }
+
+    .education-item p,
+    .cert-item p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .two-column {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .contact-card {
+      max-width: 850px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .contact-links a {
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    footer {
+      background: var(--navy);
+      color: #d9e2ef;
+      text-align: center;
+      padding: 23px;
+      font-size: 12px;
+    }
+
+    @media (max-width: 650px) {
+      nav {
+        padding: 15px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        gap: 12px 17px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+
+      .skills-grid,
+      .two-column {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-<div class="container">
-<nav>
-    <div class="logo">DHARSHINI<span>.</span></div>
-    <div>
+  <div class="container">
+    <nav>
+      <a href="#home" class="logo">Dharshini T.</a>
+      <div class="nav-links">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#experience">Internship</a>
+        <a href="#experience">Experience</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
-    </div>
-</nav>
-</div>
+      </div>
+    </nav>
+  </div>
 </header>
 
 <main>
 
-<div class="hero">
-<div class="container">
-    <h3>WELCOME TO MY PORTFOLIO</h3>
-    <h1>I'm Dharshini,<br><span>Data Analyst</span></h1>
-    <p>
-        BCA student interested in data analytics and business intelligence.
-        I use Python, SQL and Excel to explore data, identify patterns
-        and communicate insights through visualizations.
-    </p>
-    <a href="#projects" class="btn">View Projects</a>
-    <a href="#contact" class="btn btn-outline">Contact Me</a>
-</div>
-</div>
-
-<section id="about">
-<div class="container">
-    <h2 class="section-title">About Me</h2>
-    <p>
-        I am pursuing a Bachelor of Computer Applications at
-        SDNB Vaishnav College for Women, University of Madras,
-        with expected graduation in 2027.
-        I have practical exposure to data analysis through my
-        HR Analytics project and Data Analyst internship at JeeviSoft.
-        My interests include data cleaning, data ingestion,
-        exploratory data analysis and data visualization.
-    </p>
-</div>
-</section>
-
-<section id="skills">
-<div class="container">
-    <h2 class="section-title">Technical Skills</h2>
-    <p class="section-desc">Tools and technologies I work with.</p>
-
-    <div class="skills-grid">
-        <div class="card">
-            <h3>Python</h3>
-            <p>Programming and data analysis</p>
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <span class="tag">BCA Student · 2027 Graduate</span>
+        <h1>Hi, I'm Dharshini T.</h1>
+        <h2>Aspiring Data Analyst</h2>
+        <p>
+          BCA student and Data Analyst Intern with hands-on experience
+          in Google Ads data analysis. I work with Python, SQL and Excel
+          to explore data, identify patterns and communicate useful insights.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects">Explore Projects</a>
+          <a class="btn secondary" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
         </div>
-        <div class="card">
-            <h3>SQL</h3>
-            <p>Database querying and data retrieval</p>
-        </div>
-        <div class="card">
-            <h3>Microsoft Excel</h3>
-            <p>Data handling and analysis</p>
-        </div>
-        <div class="card">
-            <h3>Power BI</h3>
-            <p>Currently learning data visualization</p>
-        </div>
-        <div class="card">
-            <h3>Pandas and NumPy</h3>
-            <p>Data manipulation and analysis</p>
-        </div>
-        <div class="card">
-            <h3>Matplotlib and Seaborn</h3>
-            <p>Data visualization</p>
-        </div>
-        <div class="card">
-            <h3>Data Analysis</h3>
-            <p>Data cleaning, ingestion and EDA</p>
-        </div>
+      </div>
     </div>
-</div>
-</section>
+  </section>
 
-<section id="softskills">
-<div class="container">
-    <h2 class="section-title">Soft Skills</h2>
-    <div class="soft-skills">
-        <span>Teamwork</span>
-        <span>Communication</span>
-        <span>Adaptability</span>
-        <span>Time Management</span>
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-intro">A little about my background and interests.</p>
+      <div class="card about-text">
+        I am pursuing a Bachelor of Computer Applications (BCA) at
+        SDNB Vaishnav College for Women, with an expected graduation
+        in 2027. I have internship experience in Google Ads data analysis
+        and practical experience in Python-based exploratory data analysis.
+        I am interested in data analytics, SQL querying, data cleaning
+        and visualization, and continuously improving my analytical skills.
+      </div>
     </div>
-</div>
-</section>
+  </section>
 
-<section id="projects">
-<div class="container">
-    <h2 class="section-title">Projects</h2>
-    <p class="section-desc">My data analytics project.</p>
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <p class="section-intro">Tools and concepts I have worked with.</p>
 
-    <div class="projects-grid">
-        <div class="card project">
-            <span class="tag">Python</span>
-            <span class="tag">HR Analytics</span>
-
-            <h3>HR Analytics</h3>
-
-            <p>
-                Exploratory data analysis project focused on
-                examining HR data and identifying employee-related patterns.
-            </p>
-
-            <ul>
-                <li>Performed exploratory data analysis using Python.</li>
-                <li>Used Pandas and NumPy for data manipulation.</li>
-                <li>Created visualizations using Matplotlib and Seaborn.</li>
-                <li>Examined patterns and trends in the dataset.</li>
-            </ul>
-
-            <p><b>Tools:</b> Python, Pandas, NumPy, Matplotlib, Seaborn</p>
-
-            <a href="https://github.com/Dharshini-bca/HR-Analytics-Project"
-               target="_blank" rel="noopener noreferrer">
-               View Project →
-            </a>
+      <div class="skills-grid">
+        <div class="card">
+          <h3>Programming & Database</h3>
+          <div class="skill-list">
+            <span class="skill">Python</span>
+            <span class="skill">SQL</span>
+            <span class="skill">RDBMS</span>
+            <span class="skill">Query Writing</span>
+          </div>
         </div>
+
+        <div class="card">
+          <h3>Data Analysis</h3>
+          <div class="skill-list">
+            <span class="skill">Pandas</span>
+            <span class="skill">NumPy</span>
+            <span class="skill">EDA</span>
+            <span class="skill">Data Cleaning</span>
+            <span class="skill">Microsoft Excel</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Data Visualization</h3>
+          <div class="skill-list">
+            <span class="skill">Matplotlib</span>
+            <span class="skill">Seaborn</span>
+            <span class="skill">Power BI - Foundational</span>
+            <span class="skill">Dashboards</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Professional Skills</h3>
+          <div class="skill-list">
+            <span class="skill">Analytical Thinking</span>
+            <span class="skill">Problem Solving</span>
+            <span class="skill">Attention to Detail</span>
+            <span class="skill">Quick Learner</span>
+          </div>
+        </div>
+      </div>
     </div>
-</div>
-</section>
+  </section>
 
-<section id="experience">
-<div class="container">
-    <h2 class="section-title">Internship Experience</h2>
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Featured Project</h2>
+      <p class="section-intro">Practical work demonstrating my data analysis skills.</p>
 
-    <div class="experience">
-        <h3>Data Analyst Intern | JeeviSoft</h3>
-        <p class="meta">Chromepet, Chennai | June 2026</p>
+      <div class="card project-card">
+        <h3>HR Analytics – Exploratory Data Analysis</h3>
+        <p class="project-stack">
+          Python · Pandas · NumPy · Matplotlib · Seaborn
+        </p>
+
+        <p>
+          An exploratory data analysis project focused on understanding
+          employee-related data and identifying workforce trends.
+        </p>
 
         <ul>
-            <li>
-                Ingested Google Ads search-term data into the
-                Ads Control application and prepared it for analysis.
-            </li>
-            <li>
-                Analysed approximately 4,000+ search terms and applied
-                positive and negative keyword filtering.
-            </li>
-            <li>
-                Compared seed-database keywords with suggested search terms
-                and reviewed approved suggestions to support keyword management.
-            </li>
+          <li>Performed data cleaning, preprocessing and EDA on 2,845 employee records using Python, Pandas and NumPy.</li>
+          <li>Analyzed employee performance, engagement, satisfaction and training outcomes to identify workforce trends.</li>
+          <li>Created visualizations using Matplotlib and Seaborn to communicate key insights.</li>
         </ul>
+
+        <a class="btn primary"
+           href="https://github.com/Dharshini-bca/HR-Analytics-Project"
+           target="_blank" rel="noopener">
+          View Project on GitHub
+        </a>
+      </div>
     </div>
-</div>
-</section>
+  </section>
 
-<section id="education">
-<div class="container">
-    <h2 class="section-title">Education</h2>
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <p class="section-intro">Internship and practical learning experience.</p>
 
-    <div class="education">
-        <h3>Bachelor of Computer Applications (BCA)</h3>
-        <p>SDNB Vaishnav College for Women</p>
-        <p>University of Madras</p>
-        <p class="meta">Expected Graduation: 2027</p>
+      <div class="card experience">
+        <h3>Data Analyst Intern – Jeevisoft</h3>
+        <p class="meta">Chennai · June 2026 · 1 Month</p>
+        <ul>
+          <li>Analyzed Google Ads search terms to identify irrelevant clicks that caused wasted ad spend.</li>
+          <li>Classified search terms into positive and negative keywords using a seed database.</li>
+          <li>Cleaned and filtered search term data in Excel to prepare it for analysis and reporting.</li>
+          <li>Identified changes in dashboard metrics and validated data ingestion figures.</li>
+        </ul>
+      </div>
+
+      <div class="card experience">
+        <h3>SQL Intern – FACE Prep</h3>
+        <p class="meta">AI-Assisted Querying · 2026</p>
+        <ul>
+          <li>Learned SQL fundamentals and practiced queries on relational databases.</li>
+          <li>Used AI assistants to build, refine and debug SQL queries.</li>
+          <li>Completed the program and earned the FACE Prep SQL certificate.</li>
+        </ul>
+      </div>
     </div>
+  </section>
 
-    <div class="education">
-        <h3>Higher Secondary Certificate (HSC)</h3>
-        <p>Zion Matriculation Higher Secondary School</p>
-        <p class="meta">2024 | 81%</p>
-    </div>
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <p class="section-intro">Academic background.</p>
 
-    <div class="education">
-        <h3>Secondary School Leaving Certificate (SSLC)</h3>
-        <p>Zion Matriculation Higher Secondary School</p>
-        <p class="meta">2022 | 76%</p>
-    </div>
-</div>
-</section>
-
-<section id="certifications">
-<div class="container">
-    <h2 class="section-title">Certifications</h2>
-
-    <div class="certificate-grid">
-        <div class="card">
-            <h3>RDBMS</h3>
-            <p>NPTEL Certification</p>
+      <div class="card">
+        <div class="education-item">
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p>SDNB Vaishnav College for Women, Madras University, Chennai</p>
+          <p>Expected Graduation: 2027 · 82.6% (CGPA: 8.69)</p>
         </div>
-        <div class="card">
-            <h3>Data Science</h3>
-            <p>College Skill Development Course</p>
+
+        <div class="education-item">
+          <h3>Higher Secondary (HSC)</h3>
+          <p>Zion Matriculation Higher Secondary School · 2024 · 81%</p>
         </div>
-        <div class="card">
-            <h3>SQL with AI Assistant Querying</h3>
-            <p>FacePrep</p>
+
+        <div class="education-item">
+          <h3>Secondary School (SSLC)</h3>
+          <p>Zion Matriculation Higher Secondary School · 2022 · 76%</p>
         </div>
-        <div class="card">
-            <h3>Data Analyst Internship</h3>
-            <p>JeeviSoft</p>
-        </div>
+      </div>
     </div>
-</div>
-</section>
+  </section>
 
-<section id="languages">
-<div class="container">
-    <h2 class="section-title">Languages</h2>
-    <p>Tamil (Native) | English</p>
-</div>
-</section>
+  <section id="certifications">
+    <div class="container">
+      <h2 class="section-title">Certifications</h2>
+      <p class="section-intro">Courses and certifications completed.</p>
 
-<section id="resume">
-<div class="container">
-    <h2 class="section-title">My Resume</h2>
-    <p class="section-desc">View or download my resume.</p>
-    <a href="resume.pdf" download class="btn">Download Resume</a>
-</div>
-</section>
-
-<section id="contact">
-<div class="container">
-    <h2 class="section-title">Contact Me</h2>
-    <p class="section-desc">
-        Feel free to connect with me for professional opportunities.
-    </p>
-
-    <div class="contact-links">
-        <a href="mailto:dharshinit0805@gmail.com">Email</a>
-
-        <a href="https://www.linkedin.com/in/dharshini-t-a0361440a"
-           target="_blank" rel="noopener noreferrer">LinkedIn</a>
-
-        <a href="https://github.com/Dharshini-bca"
-           target="_blank" rel="noopener noreferrer">GitHub</a>
+      <div class="card">
+        <div class="cert-item">
+          <h3>NPTEL – RDBMS</h3>
+        </div>
+        <div class="cert-item">
+          <h3>FACE Prep – SQL Certificate</h3>
+        </div>
+        <div class="cert-item">
+          <h3>Jeevisoft – Data Analyst Internship Certificate</h3>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <p style="margin-top:18px;">
-        Phone: 9025817061<br>
-        Location: Chennai, Tamil Nadu
-    </p>
-</div>
-</section>
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="section-intro">Feel free to reach out for opportunities and professional connections.</p>
+
+      <div class="card contact-card">
+        <h3>Dharshini T.</h3>
+        <p>Data Analyst Aspirant · Chennai, Tamil Nadu, India</p>
+
+        <div class="contact-links">
+          <a href="mailto:dharshinit0805@gmail.com">Email</a>
+          <a href="tel:+919025817061">Phone</a>
+          <a href="https://www.linkedin.com/in/dharshini-t-a0361440a"
+             target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/Dharshini-bca"
+             target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
 </main>
 
 <footer>
-    © 2026 Dharshini | Data Analyst Portfolio
+  <p>© 2026 Dharshini T. | Data Analyst Portfolio</p>
 </footer>
 
 </body>
